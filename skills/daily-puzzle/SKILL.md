@@ -16,7 +16,7 @@ For a chosen theme or rating use `tactics-practice`. For a puzzle from an earlie
 
 ## Workflow
 
-1. Call `daily_chess_puzzle`. It takes no arguments. It is read only and needs no sign in.
+1. Call `daily_chess_puzzle`. It takes no arguments. It is read only. The connection needs a free OpZero account, which the client signs in to when the connector is added.
 2. Present the position only: the puzzle ID, the rating, the side to move and the opponent's last move. If the client shows the playable board card, do not reprint the board. In a text session show the returned text board in a code block and offer the FEN. Leave out the `Themes` and `Solution` lines.
 3. Mention the rating plainly if it looks far from the learner's level. The daily puzzle cannot be filtered, so offer a themed puzzle at their level as an alternative. Do not swap it without asking.
 4. Wait for the learner's move. Check it against the stored solution: the learner plays the 1st, 3rd and 5th entries, the opponent the others. On a match, play the opponent's reply and wait again. On a miss, say it is not the puzzle's move and let them retry.

@@ -4,7 +4,7 @@
 
 - The Chess Puzzles server at chess-puzzles.mcp.opzero.sh hosts puzzles taken from the Lichess open puzzle database (https://database.lichess.org/#puzzles), which Lichess releases under CC0.
 - OpZero runs the server. Neither the server nor this plugin is affiliated with or endorsed by Lichess.
-- The server needs no account. Its own description says requests are not stored.
+- The server needs a free OpZero account and OAuth sign in. Its own description says requests are not stored, and it keeps nothing per user.
 
 ## What is hosted
 
@@ -37,6 +37,6 @@ If a learner knows their Lichess puzzle rating, centre the range on it and use a
 ## What the server does not do
 
 - No engine evaluation and no analysis of positions outside the library.
-- No accounts, scores, streaks or history. Progress exists only in the current conversation.
+- No scores, streaks or history. Progress exists only in the current conversation.
 - No filter by opening name, by piece type, by popularity or by game source.
 - No link to the original game in the result.

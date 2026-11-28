@@ -16,7 +16,7 @@ Use `daily-puzzle` for today's shared puzzle and `review-a-puzzle` when the lear
 
 ## Tools
 
-All three are read only and need no sign in.
+All three are read only. The server needs the learner signed in with a free OpZero account; the client handles that sign in when the connector is added.
 
 | Tool | Use | Arguments that matter |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ Keep the puzzle ID and the count of moves played in every turn so the place in t
 
 ## A session of several puzzles
 
-Serve one puzzle at a time and finish or abandon it before fetching the next. Keep a short tally in the conversation: puzzle ID, rating, solved or not, hints used. The server keeps no account, score or history, so the tally lives only in this chat. Say so if the learner asks for long term progress tracking.
+Serve one puzzle at a time and finish or abandon it before fetching the next. Keep a short tally in the conversation: puzzle ID, rating, solved or not, hints used. The server keeps no score or history, so the tally lives only in this chat. Say so if the learner asks for long term progress tracking.
 
 ## Empty results and errors
 
