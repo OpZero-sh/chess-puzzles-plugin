@@ -5,6 +5,7 @@
       "chess_puzzle",
       "daily_chess_puzzle",
       "get_chess_puzzle"
-    ]
+    ],
+    "token_env": "CHESS_PUZZLES_ACCESS_TOKEN"
   }
 }

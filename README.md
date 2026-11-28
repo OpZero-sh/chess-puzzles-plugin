@@ -45,11 +45,11 @@ The public [Chess Puzzles service](https://chess-puzzles.mcp.opzero.sh/) hosts p
 - The hosted library is a growing part of the full database. A theme and rating combination, or a puzzle ID you found on lichess.org, may not be available yet.
 - The daily selection is the service's own pick and changes at 00:00 UTC.
 - There is no engine. Moves are checked against the stored puzzle line, and explanations are Claude's reading of that line.
-- No account is required and nothing is saved between conversations.
+- A free OpZero account is required. The first time you connect, your client opens the OpZero sign in, where you can sign in or create an account. Nothing is saved between conversations.
 
 ## What the plugin runs, sends and fetches
 
-- **One remote MCP server:** `https://chess-puzzles.mcp.opzero.sh/mcp`. A request carries only the tool arguments: a theme, rating bounds or a puzzle ID. No sign in is used. The service states that requests are not stored.
+- **One remote MCP server:** `https://chess-puzzles.mcp.opzero.sh/mcp`. The server requires OAuth sign in with a free OpZero account; the account identifies you to the service by your sign in email and an OpZero user id. A request carries your access token and the tool arguments: a theme, rating bounds or a puzzle ID. The service states that requests are not stored and that it keeps nothing per user.
 - **No hooks, no local server and no install step.** Nothing in the plugin runs a program on your machine.
 - **No scripts in this repository.** Two optional scripts for people working from a checkout live in the catalog repository, https://github.com/OpZero-sh/plugins. Claude does not run them and the plugin does not need them. They do something only if you clone the catalog and run them yourself.
   - `tools/build_openai.py` in the catalog builds the ZIP package for ChatGPT and Codex from the files in this repository. It reads local files, writes ZIP files to the folder you name and makes no network request.
